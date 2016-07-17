@@ -1,13 +1,13 @@
 ##SQL##
 
-###Where, Having, Group By, Order By###
+### - Where, Having, Group By, Order By ###
 	- The HAVING clause enables you to specify conditions that filter which group results appear in the final results
 	- The following is the position of the HAVING clause in a query
 		SELECT-->FROM-->WHERE-->GROUP BY-->HAVING-->ORDER BY
 	 	Ex:-SELECT ID, NAME, AGE, ADDRESS, SALARY FROM CUSTOMERS GROUP BY age HAVING COUNT(age) >= 2;
 
-Union and Union All
-Inner Join, Left Join, Right Join, Full Join
+### - Union and Union All ###
+### - Inner Join, Left Join, Right Join, Full Join ###
 	- SELECT table1.column1, table2.column2 FROM table1 INNER JOIN table2 ON table1.common_field = table2.common_field;
 	- The SQL FULL JOIN combines the results of both left and right outer joins
 
