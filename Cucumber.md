@@ -1,5 +1,5 @@
 ```ruby
-Feature: Claims Status functionality feature
+Feature: ClaimCenter Claims Status feature
 
 	Background:
 		Given User logged in as Claim Rep
