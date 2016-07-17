@@ -1,4 +1,5 @@
 SQL
+
 Where, Having, Group By, Order By
 	- The HAVING clause enables you to specify conditions that filter which group results appear in the final results
 	- The following is the position of the HAVING clause in a query
