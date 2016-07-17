@@ -1,31 +1,31 @@
 ```ruby
-Feature: ClaimCenter Claims Status feature
+Feature: claimCenter claims status feature
 
 	Background:
-		Given User logged in as Claim Rep
-		And Remove DB catche data
+		Given user logged in as claim Rep
+		And remove db session data
 	
 	@web
-	Scenario: Claim status should be closed after full payment
-		Given User is in ClaimCenter home page
-		And Load Data from Database for excution
-		When User Cretaes Claim
-		And Cretae 1 Exposure
-		And Make a Payment as full payment
-		Then Check Claim Status for Closed
-		And Check Claims Tasks "Claim Closed" in "Closed" Status
+	Scenario: claim status should be closed after full payment
+		Given user is in claimCenter home page
+		And load data from database for excution
+		When create first notice of loss claim
+		And create 1 Exposure
+		And make a payment as full payment
+		Then check claim status for closed
+		And check claims tasks "claim closed" in "closed" status
 
 
 	Scenario Outline: Data Driven Test
 		Given user navigates to SOFTWARETESTINGHELP.COM
-		When user logs in using Username as <username> and Password <password>
+		When user logs in using username as <username> and password <password>
 		Then login should be successful
 			
 			Examples:
 			|username	|password	|
-			|Tom		|password1	|
-			|Harry		|password2	|
-			|Jerry		|password3	|
+			|tom		|password1	|
+			|harry		|password2	|
+			|jerry		|password3	|
 ```
 
 ```java
