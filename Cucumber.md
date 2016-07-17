@@ -26,3 +26,18 @@ Feature: Claims Status functionality feature
 			|Tom		|password1	|
 			|Harry		|password2	|
 			|Jerry		|password3	|
+```
+
+```java
+Hooks
+@Before
+	public void beforeScenario() {}
+	
+	@After
+	public void afterScenario() {}
+	
+	@Before("@web")
+	public void beforeWebScenario() {}
+	
+	@After("@web")
+	public void afterWebScenario() {}
