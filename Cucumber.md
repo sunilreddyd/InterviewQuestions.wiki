@@ -2,7 +2,7 @@
 Feature: claimCenter claims status feature
 
 	Background:
-		Given user logged in as claim Rep
+		Given user logged in as claimRep
 		And remove db session data
 	
 	@web
