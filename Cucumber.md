@@ -30,7 +30,7 @@ Feature: Claims Status functionality feature
 
 ```java
 Hooks
-@Before
+	@Before
 	public void beforeScenario() {}
 	
 	@After
