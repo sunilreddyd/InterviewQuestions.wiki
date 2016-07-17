@@ -10,7 +10,7 @@ Feature: claimCenter claims status feature
 		Given user is in claimCenter home page
 		And load data from database for excution
 		When create first notice of loss claim
-		And create 1 Exposure
+		And create 1 exposure
 		And make a payment as full payment
 		Then check claim status for closed
 		And check claims tasks "claim closed" in "closed" status
