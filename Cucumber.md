@@ -11,9 +11,9 @@ Feature: claimCenter claims status feature
 		And load data from database for execution
 		When create first notice of loss claim
 		And create 1 exposure
-		|field name|field value|
-		|exposure name|inland marine|
-		|property location|home address|
+		     |field name        |field value   |
+		     |exposure name     |inland marine |
+		     |property location |home address  |
 
 		And make a payment as full payment
 		Then check claim status for closed
