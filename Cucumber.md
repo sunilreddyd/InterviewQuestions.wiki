@@ -13,7 +13,8 @@ Feature: claimCenter claims status feature
 		And create 1 exposure
 		|field name|field value|
 		|exposure name|inland marine|
-		|property location|Home Address|
+		|property location|home address|
+
 		And make a payment as full payment
 		Then check claim status for closed
 		And check claims tasks "claim closed" in "closed" status
