@@ -11,7 +11,7 @@ Feature: claimCenter claims status feature
 		And load data from database for execution
 		When create first notice of loss claim
 		And create 1 exposure
-		     |field name        |field value   |
+		     |Field Name        |Field Value   |
 		     |exposure name     |inland marine |
 		     |property location |home address  |
 
