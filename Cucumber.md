@@ -8,9 +8,12 @@ Feature: claimCenter claims status feature
 	@web
 	Scenario: claim status should be closed after full payment
 		Given user is in claimCenter home page
-		And load data from database for excution
+		And load data from database for execution
 		When create first notice of loss claim
 		And create 1 exposure
+		|Field Name|Field Value|
+		|Exposure Name|Inland Marine|
+		|Property Location|Home Address|
 		And make a payment as full payment
 		Then check claim status for closed
 		And check claims tasks "claim closed" in "closed" status
