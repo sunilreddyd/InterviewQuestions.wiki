@@ -6,17 +6,13 @@ Questions:
 > 	titles
 > 	departments
 > 	dept_manager
-`select count(*) from titles; --443308`
 
-`select count(*) from departments; --9`
-
-`select count(*) from employees;--300024`
-
-`select count(*) from salaries;--2844047`
-
-`select count(*) from dept_emp;--331603`
-
-`select count(*) from dept_manager;--24`
+        a. select count(*) from titles; --443308
+        b. select count(*) from departments; --9
+        c. select count(*) from employees;--300024
+        d. select count(*) from salaries;--2844047
+        e. select count(*) from dept_emp;--331603
+        f. select count(*) from dept_manager;--24
 
 
 > 2) Get Employee firstName and Last Name, Emp ID and Hire Date from Employee table
