@@ -31,6 +31,7 @@ Questions:
 Answers:
 
 1) Get Record count from following tables?
+
 	select count(*) from titles; --443308
 	select count(*) from departments; --9
 	select count(*) from employees;--300024
