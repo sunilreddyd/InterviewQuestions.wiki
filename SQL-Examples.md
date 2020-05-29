@@ -32,12 +32,16 @@ Answers:
 
 `1)`
 	`select count(*) from titles; --443308`
+
 	`select count(*) from departments; --9`
+
 	`select count(*) from employees;--300024`
+
 	`select count(*) from salaries;--2844047`
+
 	`select count(*) from dept_emp;--331603`
+
 	`select count(*) from dept_manager;--24`
-`***`
 
 
 `2) `
