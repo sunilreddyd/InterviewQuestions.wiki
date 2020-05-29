@@ -1,29 +1,30 @@
-1) Get Record count from following tables
-	employees
-	dept_emp
-	Salaries
-	titles
-	departments
-	dept_manager
-2) Get Employee firstName and Last Name, Emp ID and Hire Date from Employee table
-3) Get Employee Name, Salary
-4) Get Employee ID, Name, Department ID, Name
-5) Get Employee ID, Name, Salary, Department ID, Name
-6) Get manager for each department
-7) Get Empl Title, Name
-8) Get Department ID, Name, Manager, Employee Count for each department
-9) Get Department ID, Name, Manager, Employee Count for department which has more than 20k Employees
-10) Get top 10 salaries for Employees
-11) Get Employees who Joined Between two dates
-12) Get Unique Title in Organization
-13) Get Salaries of all Department Managers
-14) Get Avg Salary of Each Department
-15) Get Male Employees Count in Org and Get Female Employees Count in Org
-16) Get Employees Avg Age
-17) Get Employees who worked for more than 10 Years
-18) Get Employees with Same Last Name
-19) Get Employees with Same First Name
-20) Get Employees with Same First Name and Last Name
+Questions:
+> 1) Get Record count from following tables
+> 	employees
+> 	dept_emp
+> 	Salaries
+> 	titles
+> 	departments
+> 	dept_manager
+> 2) Get Employee firstName and Last Name, Emp ID and Hire Date from Employee table
+> 3) Get Employee Name, Salary
+> 4) Get Employee ID, Name, Department ID, Name
+> 5) Get Employee ID, Name, Salary, Department ID, Name
+> 6) Get manager for each department
+> 7) Get Empl Title, Name
+> 8) Get Department ID, Name, Manager, Employee Count for each department
+> 9) Get Department ID, Name, Manager, Employee Count for department which has more than 20k Employees
+> 10) Get top 10 salaries for Employees
+> 11) Get Employees who Joined Between two dates
+> 12) Get Unique Title in Organization
+> 13) Get Salaries of all Department Managers
+> 14) Get Avg Salary of Each Department
+> 15) Get Male Employees Count in Org and Get Female Employees Count in Org
+> 16) Get Employees Avg Age
+> 17) Get Employees who worked for more than 10 Years
+> 18) Get Employees with Same Last Name
+> 19) Get Employees with Same First Name
+> 20) Get Employees with Same First Name and Last Name
 
 
 
