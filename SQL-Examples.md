@@ -38,6 +38,8 @@ Answers:
 	select count(*) from salaries;--2844047
 	select count(*) from dept_emp;--331603
 	select count(*) from dept_manager;--24
+***
+
 
 2) Get Employee firstName and Last Name, Emp ID and Hire Date from Employee table
 	select emp_no, first_name, last_name, hire_date from employees;
